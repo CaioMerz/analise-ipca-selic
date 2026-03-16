@@ -1,0 +1,9 @@
+# Banco de dados local
+dados/dados_economicos.db
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+.venv/
